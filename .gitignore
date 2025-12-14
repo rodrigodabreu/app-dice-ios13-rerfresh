@@ -1,0 +1,47 @@
+# Xcode
+	.DS_Store
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+*.playground/xcuserdata/
+*.playground/playgrounddata/
+*.playground/timeline/
+build/
+
+# Swift Package Manager
+	.build/
+Package.resolved
+
+# Carthage
+Carthage/Build/
+Carthage/Checkouts/
+
+# Cocoapods
+Pods/
+Podfile.lock
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Other
+	.swiftpm/
+	.vscode/
+	.idea/
+*.swp
+*~.nib
+*.bak
+*.pyc
+*.o
+*.d
+*.gcno
+*.gch
+*.swo
+*.ipa
+*.app
+*.mobileprovision
+*.xcarchive
+*.log
